@@ -1,3 +1,5 @@
+https://medium.com/mlearning-ai/detecting-objects-with-yolov5-opencv-python-and-c-c7cf13d1483c
+
 You may be wondering what is the file yolov5s.onnx and where can you find it.
 
 yolov5s.onnx is the model file in a format recognized by OpenCV. The original file, yolov5s.pt, can be found in the [YOLOv5 github repository](https://github.com/ultralytics/yolov5/releases).
