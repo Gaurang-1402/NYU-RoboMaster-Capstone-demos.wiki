@@ -4,13 +4,24 @@ yolov5s.onnx is the model file in a format recognized by OpenCV. The original fi
 
 In order to OpenCV read the model file, it is necessary to convert it to the ONNX format. That is why we are using yolov5s.onnx here.
 
-## Convert to ONNX
+## Convert to torchscript
 
 ```
 git clone https://github.com/ultralytics/yolov5.git
 cd yolov5
 python export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize --simplify
 ```
+
+## Convert to .onnx
+
+```
+git clone https://github.com/ultralytics/yolov5.git
+cd yolov5
+python export.py --weights ./yolov5s.pt --img-size 640 --batch-size 1 --device 0 --dynamic --optimize --simplify --include onnx
+
+```
+
+
 
 
 Converting YOLOv5 models to different formats can be easily done [following the instructions here](https://github.com/ultralytics/yolov5/issues/251).
