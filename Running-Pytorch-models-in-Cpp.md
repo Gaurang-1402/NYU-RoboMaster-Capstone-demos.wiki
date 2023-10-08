@@ -9,7 +9,7 @@ In order to OpenCV read the model file, it is necessary to convert it to the ONN
 ```
 git clone https://github.com/ultralytics/yolov5.git
 cd yolov5
-python export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize --simplify
+python3 export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize --simplify
 ```
 
 ## Convert to .onnx
@@ -17,7 +17,8 @@ python export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize
 ```
 git clone https://github.com/ultralytics/yolov5.git
 cd yolov5
-python export.py --weights ./yolov5s.pt --img-size 640 --batch-size 1 --device 0 --dynamic --optimize --simplify --include onnx
+python3 export.py --weights ./best.pt --img-size 640 --batch-size 1 --device cpu --dynamic --optimize --simplify --include onnx --opset 11
+
 
 ```
 
