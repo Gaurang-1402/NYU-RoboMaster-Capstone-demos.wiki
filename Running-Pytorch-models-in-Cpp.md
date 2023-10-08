@@ -4,6 +4,15 @@ yolov5s.onnx is the model file in a format recognized by OpenCV. The original fi
 
 In order to OpenCV read the model file, it is necessary to convert it to the ONNX format. That is why we are using yolov5s.onnx here.
 
+## Convert to ONNX
+
+```
+git clone https://github.com/ultralytics/yolov5.git
+cd yolov5
+python export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize --simplify
+```
+
+
 Converting YOLOv5 models to different formats can be easily done [following the instructions here](https://github.com/ultralytics/yolov5/issues/251).
 
 For you convenience, you can just [donwload my `yolov5s.onnx`here](https://github.com/doleron/yolov5-opencv-cpp-python/raw/main/config_files/yolov5s.onnx).
