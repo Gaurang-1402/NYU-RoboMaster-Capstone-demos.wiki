@@ -22,7 +22,6 @@ And a build folder where our compiled main.cpp file will be stored
 touch main.cpp
 touch CMakeLists.txt
 
-#################################################################
 touch main.cpp file will contain the following code:
 
 // import libraries 
@@ -34,7 +33,7 @@ int main(){
   torch::Tensor x = torch::randn({2,3}); // create torch random tensor
   std::cout << x;} // print tensor
 
-#################################################################
+
 touch CMakeLists.txt file will contain the following:
 
 cmake_minimum_required(VERSION 3.0)
@@ -53,8 +52,8 @@ add_executable(debugfunc main.cpp)
 # link torch libraries to our executable
 target_link_libraries(debugfunc "${TORCH_LIBRARIES}")
 set_property(TARGET debugfunc PROPERTY CXX_STANDARD 14)
-#################################################################
 
+```
 # create build folder
 mkdir build
 Now we have everything ready to compile, build and run our main.cpp file.
@@ -67,6 +66,8 @@ cmake ..
 make
 # run the built file
 ./debugfunc
+
+```
 If everything was done correctly, you should see the following output:
 
 
@@ -75,19 +76,26 @@ Congratulations, you can now build and run files that use torch C++ library! Nex
 
 Torchvision Installation
 Let’s go back to our Desktop directory and create another folder called torchvision. First of all download as zip torchvision C++ library from [here](https://github.com/pytorch/vision) , place it into out torchvision directory and unzip. After that we go into the unzipped folder vision-main, create a build directory and open CMakeLists.txt file in the vision-main to amend and add some things.
+```
 
 mkdir torchvision
 unzip vision-main.zip
 cd vision-main
+```
 
+```
 mkdir build
+
+```
+
 The final version of the CMakeLists.txt file looks like below for me. I added CMAKE_PREFIX_PATH and turned off all the options like WITH_CUDA, WITH_PNG, WITH_JPEG and USE_PYTHON.
 
 After that we go into the build folder, and compile, build and install the library.
-
+```
 cd build
 cmake ..
 make
+```
 sudo make install
 If you didn’t see any errors (warnings are not errors!) then everything should be fine. Now let’s test that we can import the torchvision library in a project. Go back to the torchinstall folder into main.cpp and CMakeLists.txt files and amend them as follows:
 
