@@ -10,6 +10,18 @@ First colcon build
 colcon build --symlink-install
 ```
 
-Now you have to move
+You will now have an ```install``` folder.
 
-<ws>/src/
+Now you have to move images to the appropriate folder for the code to work
+
+Find images in 
+
+```
+<ws>/src/demo_cv/src/images 
+```
+
+to 
+
+```
+<ws>/install/demo_cv/share/demo_cv/images
+```
