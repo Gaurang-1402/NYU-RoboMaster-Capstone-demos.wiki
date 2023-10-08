@@ -137,3 +137,5 @@ You should see no errors and again the same tensor output:
 ![image](https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/assets/71042887/7917a053-5ba2-4570-ac61-378c4d8560e3)
 
 Cool, we have installed now Torchvision library as well!
+
+
