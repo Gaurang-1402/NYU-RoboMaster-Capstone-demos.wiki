@@ -5,7 +5,20 @@ https://download.pytorch.org/libtorch/cpu/libtorch-cxx11-abi-shared-with-deps-2.
 ![image](https://github.com/Gaurang-1402/NYU-RoboMaster-Capstone-demos/assets/71042887/f593f3ba-7b72-407b-a277-390fa83b70ac)
 
 
-Install it at /home/<user_name>
+The two links provided correspond to different Application Binary Interfaces (ABIs) for LibTorch: the pre-C++11 ABI and the C++11 ABI. The ABI is a standard for binary interaction in computer software, and a change in ABI can break binary compatibility between software components.
+
+1. **Pre-C++11 ABI:** 
+   - If you are working with older codebases or libraries compiled with a pre-C++11 ABI, you should choose this version. 
+   - This version is more compatible with older C++ standards and libraries.
+
+2. **C++11 ABI:** 
+   - If you are working on newer projects or using newer libraries compiled with a C++11 or later ABI, this is the version you should choose.
+   - This version is more suited to modern C++ standards and libraries.
+
+Your choice depends on the other libraries and codebases you will be interacting with. Go with the C++11 ABI version of LibTorch.
+
+
+### Install it at /home/<user_name>
 
 Setting up LibTorch for C++ development on Ubuntu involves several steps. Here’s a breakdown of the process:
 
@@ -81,10 +94,3 @@ make
 
 This setup should get you started with LibTorch in C++ on Ubuntu. Ensure that the paths and filenames match your system configuration and project structure.
 
-\n
-**Q1:** What are the advantages of using LibTorch for machine learning projects in C++ compared to other libraries like TensorFlow or Dlib?
-\n
-**Q2:** How can I integrate other libraries or tools like OpenCV with LibTorch in my C++ project?
-\n
-**Q3:** Are there any IDEs or tools that can streamline the development process when working with LibTorch in C++ on Ubuntu?
-\n
