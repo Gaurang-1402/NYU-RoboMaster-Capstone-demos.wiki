@@ -25,3 +25,15 @@ to
 ```
 <ws>/install/demo_cv/share/demo_cv/images
 ```
+
+Now you can run nodes
+
+```
+ros2 run demo_cv image_publisher 
+```
+and
+
+
+```
+ros2 run demo_cv traditional_cv 
+```
