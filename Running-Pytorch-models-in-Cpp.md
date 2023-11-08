@@ -19,7 +19,7 @@ python3 export.py --weights ./path/to/best.pt --img-size 640 --dynamic --simplif
 ```
 git clone https://github.com/ultralytics/yolov5.git
 cd yolov5
-python3 export.py --weights ./best.pt --img-size 640 --batch-size 1 --device cpu --dynamic --optimize --simplify --include onnx --opset 11
+python3 export.py --weights ./best.pt --img-size 640 --batch-size 1 --device cpu --dynamic --simplify --include onnx --opset 11
 
 
 ```
