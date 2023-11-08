@@ -11,7 +11,7 @@ In order to OpenCV read the model file, it is necessary to convert it to the ONN
 ```
 git clone https://github.com/ultralytics/yolov5.git
 cd yolov5
-python3 export.py --weights ./path/to/best.pt --img-size 640 --dynamic --optimize --simplify
+python3 export.py --weights ./path/to/best.pt --img-size 640 --dynamic --simplify
 ```
 
 ## Convert to .onnx
