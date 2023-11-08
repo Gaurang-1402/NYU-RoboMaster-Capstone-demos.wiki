@@ -24,8 +24,23 @@ python3 export.py --weights ./best.pt --img-size 640 --batch-size 1 --device cpu
 
 ```
 
+If you face
 
+```
+Traceback of TorchScript, original code (most recent call last):
+    graph(%input, %weight, %bias, %stride:int[], %padding:int[], %dilation:int[], %groups:int):
+        %output_min_max : None = prim::Constant()
+        %packed_weight_bias = prepacked::conv2d_clamp_prepack(
+                              ~~~~~~~~~ <--- HERE
+            %weight, %bias, %stride, %padding, %dilation, %groups,
+            %output_min_max, %output_min_max)
+RuntimeError: Could not run 'prepacked::conv2d_clamp_prepack' with arguments from the 'CUDA' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit https://fburl.com/ptmfixes for possible resolutions. 'prepacked::conv2d_clamp_prepack' is only available for these backends: [CPU, BackendSelect, Named, InplaceOrView, AutogradOther, AutogradCPU, AutogradCUDA, AutogradXLA, UNKNOWN_TENSOR_TYPE_ID, AutogradMLC, Tracer, Autocast, Batched, VmapMode].
 
+```
+
+Read this: https://github.com/ultralytics/yolov5/issues/2973
+
+Remove --optimize during export
 
 Converting YOLOv5 models to different formats can be easily done [following the instructions here](https://github.com/ultralytics/yolov5/issues/251).
 
